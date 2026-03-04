@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Galerie Photo Interactive</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Galerie Photo</h1>
+
+  <!-- Barre de recherche -->
+  <div class="controls">
+    <input type="text" id="searchInput" placeholder="Rechercher une image...">
+
+    <!-- Boutons de filtre -->
+    <div class="buttons">
+      <button class="filter-btn active" data-category="all">Toutes</button>
+      <button class="filter-btn" data-category="nature">Nature</button>
+      <button class="filter-btn" data-category="ville">Ville</button>
+      <button class="filter-btn" data-category="animaux">Animaux</button>
+    </div>
+  </div>
+
+  <!-- Conteneur galerie -->
+  <div class="gallery" id="gallery"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
